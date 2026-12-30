@@ -9,7 +9,7 @@
   "icons": [
     {
       "src": "./pwa-192x192.png",
-      "sizes": "489x489",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }
