@@ -1,0 +1,17 @@
+{
+  "name": "小心机",
+  "short_name": "小心机",
+  "start_url": "/xiaoxinji-source/",
+  "scope": "/xiaoxinji-source/",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#F5F5F7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
